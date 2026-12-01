@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fff7f1">
+  <meta name="theme-color" content="#100d18">
   <meta name="description" content="Welcome to my singing world — a colorful little home for songs, covers, and the joy of singing.">
   <title>My Singing World — songs from the heart</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -37,7 +37,7 @@
     <section class="collection" id="collection" aria-labelledby="collection-title">
       <div class="section-heading">
         <div><p class="eyebrow">PICK A SONG <span> / AND PRESS PLAY</span></p><h2 id="collection-title">My songbook<span class="heading-period">.</span></h2></div>
-        <p class="collection-count" id="collection-count">A LITTLE MUSIC FOR YOUR DAY</p>
+        <div class="collection-actions"><p class="collection-count" id="collection-count">A LITTLE MUSIC FOR YOUR DAY</p><button class="play-all" id="play-all" type="button"><span aria-hidden="true">▶</span> PLAY ALL</button></div>
       </div>
       <div class="toolbar">
         <label class="search-box"><span class="search-icon" aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Find a song…" aria-label="Search songs"></label>
@@ -63,12 +63,49 @@
 
   <footer class="footer"><a class="footer-mark" href="#top">♫</a><span>THANKS FOR LISTENING — KEEP SINGING.</span><a href="#top">BACK TO TOP ↑</a></footer>
 
-  <dialog class="player-dialog" id="player-dialog" aria-label="Video player">
-    <div class="player-shell"><button class="close-player" id="close-player" aria-label="Close player">✕ <span>ESC</span></button><video id="player" controls playsinline preload="metadata"></video><div class="player-caption"><div><p class="eyebrow" id="player-category"></p><h2 id="player-title"></h2></div><p id="player-description"></p></div></div>
+  <dialog class="player-dialog" id="player-dialog" aria-label="Song player">
+    <div class="player-shell"><button class="close-player" id="close-player" aria-label="Close player">✕ <span>ESC</span></button><video id="player" controls playsinline preload="metadata"></video><div class="audio-stage" id="audio-stage" hidden><img id="audio-cover" alt=""><div class="audio-stage-label">NOW PLAYING <span>♫</span></div><audio id="song-player" controls preload="metadata"></audio></div><div class="player-caption"><div><p class="eyebrow" id="player-category"></p><h2 id="player-title"></h2></div><p id="player-description"></p><div class="playlist-controls" id="playlist-controls" hidden><button id="previous-song" type="button">← PREVIOUS</button><span id="playlist-position"></span><button id="next-song" type="button">NEXT SONG →</button></div></div></div>
   </dialog>
   <script id="local-songbook" type="application/json">[
-    {"title":"Photo","src":"videos/Photo.mp4","category":"Cover","description":"A song cover from My Singing World."}
-  ]</script>
+  {
+    "title": "Mein Dekhu Teri Photo",
+    "type": "video",
+    "src": "videos/Mein%20Dekhu%20Teri%20Photo.mp4",
+    "category": "Cover",
+    "description": "A song cover from My Singing World."
+  },
+  {
+    "title": "Saripovu",
+    "type": "video",
+    "src": "videos/Saripovu.mp4",
+    "category": "Cover",
+    "description": "A song cover from My Singing World."
+  },
+  {
+    "title": "Kallu Moosi Yochisthe",
+    "type": "audio",
+    "src": "videos/kallu_moosi_yochisthe.mp3",
+    "poster": "videos/kallu_moosi_yochisthe.jpg",
+    "category": "Cover",
+    "description": "A song cover from My Singing World."
+  },
+  {
+    "title": "Nanne Nanne Choosthu",
+    "type": "audio",
+    "src": "videos/Nanne_Nanne_Choosthu.mp3",
+    "poster": "videos/Nanne_Nanne_Choosthu.jpg",
+    "category": "Cover",
+    "description": "A song cover from My Singing World."
+  },
+  {
+    "title": "Chukkale Thochave",
+    "type": "audio",
+    "src": "videos/Chukkale_thochave.mp3",
+    "poster": "videos/Chukkale_thochave.jpg",
+    "category": "Cover",
+    "description": "A song cover from My Singing World."
+  }
+]</script>
   <script src="app.js"></script>
 </body>
 </html>

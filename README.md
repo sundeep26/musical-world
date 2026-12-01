@@ -4,16 +4,16 @@ A colorful, responsive home for your singing videos. It publishes directly from 
 
 ## Add a song
 
-1. Put your singing video in the `videos/` folder. MP4 (H.264 video and AAC audio) has the broadest browser support. Keep files reasonably small for GitHub Pages.
-2. Give the file a clear name such as `A Thousand Years.mp4`. The gallery discovers supported video files in `videos/` and uses the filename as the song title. A matching image such as `A Thousand Years.jpg` will be used as its poster when present.
+1. Put your singing video or audio file in the `videos/` folder. Supported formats include MP4, WebM, MP3, M4A, WAV, and OGG. MP4 (H.264 video and AAC audio) has the broadest browser support. Keep files reasonably small for GitHub Pages.
+2. Give the file a clear name such as `A Thousand Years.mp4`. The gallery discovers supported video files in `videos/` and uses the filename as the song title. A matching image with the same base filename, such as `A Thousand Years.jpg`, will be used as its cover art when present.
 
-No song entry needs to be added to `videos.json` for the published GitHub Pages site.
+Once the file is in `videos/`, commit and push it. GitHub Pages will find it automatically; no song list needs editing.
 
 
 
 Use a matching image filename for the poster, such as `A Thousand Years.jpg`. Rename video files to change the displayed song title.
 
-On GitHub Pages, the gallery reads the public repository `videos/` folder through the GitHub contents API. The repository must be public for automatic discovery. For local HTTP previews, `videos.json` is still used; opening `index.html` directly uses the small `local-songbook` fallback embedded in the page.
+On GitHub Pages, the gallery reads the public repository `videos/` folder through the GitHub contents API. The repository must be public for automatic discovery. Use **Play All** to start the visible songs as a playlist. The player advances automatically and includes previous and next controls. The embedded local song list is only a preview fallback; GitHub Pages reads the current repository contents automatically.
 
 ## Publish with GitHub Pages
 
